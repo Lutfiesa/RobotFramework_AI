@@ -1,0 +1,31 @@
+# Robot Framework reports
+reports/*.html
+reports/*.xml
+log.html
+report.html
+output.xml
+selenium-screenshot-*.png
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
